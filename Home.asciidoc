@@ -1,0 +1,4 @@
+# Üdvözlünk a coupon wiki-n!
+
+Ez az alkalmazás kuponok gyűjtését teszi lehetővé, amelyeket partnereinknél felhasználhat!
+
