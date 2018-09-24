@@ -1,3 +1,4 @@
 Jelenleg az alkalmazásban található egy text-box ahová a nevedet beírva köszön neked az alkalmazás.
 Fantasztikus és innovatív!
-image::https://png2.kisspng.com/sh/a0fc7f79b9ba6772acd004636717062c/L0KzQYi4UsE3N2E6UJGAYUO4RLbpUvIzP2M5TZCCNUG7QYiBVsE2OWQ5TKQEOUS6Q4GCTwBvbz==/5a354eb2b27245.7518178615134429947309.png[android logo]
+
+image::https://dunked.cdn.speedyrails.net/assets/prod/22884/p17s2tfgc31jte13d51pea1l2oblr3.png[adnroid logo]
